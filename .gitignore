@@ -1,0 +1,4 @@
+# Coverage profiles (go test -coverprofile) and compiled test/binary artifacts.
+*.out
+*.test
+*.exe
